@@ -15,3 +15,17 @@ export function moveWithinArena(position: Vector2, input: Vector2, deltaSeconds:
     z: Math.max(-WORLD_SIZE.depth / 2 + PLAYER_RADIUS, Math.min(WORLD_SIZE.depth / 2 - PLAYER_RADIUS, position.z + direction.z * PLAYER_SPEED * deltaSeconds)),
   };
 }
+
+export function advanceProjectile(position: Vector2, yaw: number, speed: number, deltaSeconds: number): Vector2 {
+  return { x: position.x + Math.sin(yaw) * speed * deltaSeconds, z: position.z + Math.cos(yaw) * speed * deltaSeconds };
+}
+
+export function circleIntersectsAabb(circle: Vector2, radius: number, box: Aabb): boolean {
+  const nearestX = Math.max(box.x - box.width / 2, Math.min(circle.x, box.x + box.width / 2));
+  const nearestZ = Math.max(box.z - box.depth / 2, Math.min(circle.z, box.z + box.depth / 2));
+  return Math.hypot(circle.x - nearestX, circle.z - nearestZ) <= radius;
+}
+
+export function circlesIntersect(a: Vector2, aRadius: number, b: Vector2, bRadius: number): boolean {
+  return Math.hypot(a.x - b.x, a.z - b.z) <= aRadius + bRadius;
+}
