@@ -1,0 +1,17 @@
+{
+  "name": "arenak",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@9.15.4",
+  "scripts": {
+    "dev": "concurrently -k \"corepack pnpm --filter @arenak/game-server dev\" \"corepack pnpm --filter @arenak/web dev\"",
+    "build": "corepack pnpm --filter @arenak/shared --filter @arenak/game-core --filter @arenak/game-server --filter @arenak/web build",
+    "test": "corepack pnpm --filter @arenak/shared --filter @arenak/game-core --filter @arenak/game-server --filter @arenak/web test",
+    "lint": "corepack pnpm --filter @arenak/shared --filter @arenak/game-core --filter @arenak/game-server --filter @arenak/web lint",
+    "typecheck": "corepack pnpm --filter @arenak/shared --filter @arenak/game-core --filter @arenak/game-server --filter @arenak/web typecheck"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "typescript": "^5.7.2"
+  }
+}

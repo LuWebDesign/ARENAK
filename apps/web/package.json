@@ -1,0 +1,9 @@
+{
+  "name": "@arenak/web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": { "dev": "vite", "build": "tsc && vite build", "typecheck": "tsc --noEmit", "test": "echo no tests yet", "lint": "echo no lint configured yet" },
+  "dependencies": { "@arenak/shared": "workspace:*", "babylonjs": "^7.45.1", "colyseus.js": "^0.15.17" },
+  "devDependencies": { "@types/node": "^22.10.5", "@vitejs/plugin-basic-ssl": "^1.1.0", "typescript": "^5.7.2", "vite": "^6.1.0" }
+}

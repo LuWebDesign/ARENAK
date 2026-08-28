@@ -1,0 +1,10 @@
+# Dependencies and build output
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Environment files
+.env
+
+# Local Pi runtime state
+.atl/

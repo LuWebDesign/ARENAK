@@ -1,0 +1,10 @@
+{
+  "name": "@arenak/game-core",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./src/index.ts",
+  "scripts": { "typecheck": "tsc --noEmit", "build": "tsc", "test": "echo no tests yet", "lint": "echo no lint configured yet" },
+  "dependencies": { "@arenak/shared": "workspace:*" },
+  "devDependencies": { "typescript": "^5.7.2" }
+}

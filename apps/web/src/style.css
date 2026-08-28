@@ -1,0 +1,4 @@
+html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: #070b12; color: #fff; font-family: system-ui, sans-serif; }
+#app, #game { width: 100%; height: 100%; display: block; }
+#status { position: fixed; z-index: 5; top: 12px; left: 12px; padding: 8px 12px; border-radius: 6px; background: #0f172acc; font-size: 14px; }
+.player-label { position: fixed; z-index: 4; pointer-events: none; color: white; font-size: 13px; text-shadow: 0 1px 3px #000; }
